@@ -1,0 +1,593 @@
+{
+  "fixture": {
+    "sha256": "5b3fc984db1508cb4a8583b792b8f20208ea429702356a7474be0d59c76868ea",
+    "width": 640,
+    "height": 360,
+    "fps": 24,
+    "frames": 60,
+    "frameZeroBased": 24,
+    "ptsSeconds": 1.0,
+    "cropPx": [
+      234,
+      42,
+      401,
+      177
+    ],
+    "compositeGray": 128,
+    "license": "Original artwork generated for this benchmark."
+  },
+  "results": {
+    "obs": {
+      "tool": "OBS Studio",
+      "version": "33.0.1",
+      "access": "Free",
+      "parameters": "Chroma Key, #0ABA37. Default → similarity 130, smoothness 70, spill 140. Single frame decoded from the clip.",
+      "runs": [
+        {
+          "toolRun": "obs-default",
+          "exportFile": "obs-frame-output-default.png",
+          "exportSha256": "1f0c9476210ca8da094cae6df1511f743b98a0392e4b8c445c10e48a32af1d25",
+          "frameIndex": 24,
+          "exportTimestamp": 1.0,
+          "exportSize": [
+            640,
+            360
+          ],
+          "nativeViewport": null,
+          "markerMedian": [
+            56.0,
+            56.0,
+            56.0,
+            233.0,
+            232.5,
+            56.0
+          ],
+          "greenPixels": 0,
+          "outerBandPixels": 7015,
+          "greenPercent": 0.0,
+          "lowContrastPixels": 2632,
+          "innerBandPixels": 2795,
+          "outerColorErrorPixels": 1134,
+          "outerColorErrorPercent": 16.16535994297933,
+          "lowContrastPercent": 94.16815742397138,
+          "elapsedSeconds": 9.397537955,
+          "archiveExport": "exports/obs-default.png",
+          "archiveScoredFrame": "scored-frames/obs-default.png",
+          "archiveFrameMarkerReference": "scored-frames/obs-frame-input-default.png"
+        },
+        {
+          "toolRun": "obs-tuned",
+          "exportFile": "obs-frame-output-tuned.png",
+          "exportSha256": "50958479693e20400874e2fcb7788a27e3d92f9aef298c3b0a945e8ac7d5677d",
+          "frameIndex": 24,
+          "exportTimestamp": 1.0,
+          "exportSize": [
+            640,
+            360
+          ],
+          "nativeViewport": null,
+          "markerMedian": [
+            56.0,
+            56.0,
+            56.0,
+            233.0,
+            232.5,
+            56.0
+          ],
+          "greenPixels": 188,
+          "outerBandPixels": 7015,
+          "greenPercent": 2.6799714896650038,
+          "lowContrastPixels": 0,
+          "innerBandPixels": 2795,
+          "outerColorErrorPixels": 929,
+          "outerColorErrorPercent": 13.24305060584462,
+          "lowContrastPercent": 0.0,
+          "elapsedSeconds": 1.6318769560000002,
+          "archiveExport": "exports/obs-tuned.png",
+          "archiveScoredFrame": "scored-frames/obs-tuned.png",
+          "archiveFrameMarkerReference": "scored-frames/obs-frame-input-tuned.png"
+        }
+      ]
+    },
+    "removegreen": {
+      "tool": "RemoveGreen",
+      "version": "Web, build undisclosed",
+      "access": "Free tier / online",
+      "parameters": "Auto color. Strength / edge / spill 62 / 28 / 35 → 71 / 35 / 52.",
+      "runs": [
+        {
+          "toolRun": "removegreen-default",
+          "exportFile": "removegreen-baseline-timed.webm",
+          "exportSha256": "1a2a2a33966d9f2c870e31d5e4c3cf61d0da5b2ee028b17d934c286ff886c17d",
+          "frameIndex": 24,
+          "exportTimestamp": 1,
+          "exportSize": [
+            1280,
+            720
+          ],
+          "nativeViewport": null,
+          "markerMedian": [
+            55.0,
+            55.0,
+            55.0,
+            233.5,
+            233.0,
+            54.5
+          ],
+          "greenPixels": 0,
+          "outerBandPixels": 7015,
+          "greenPercent": 0.0,
+          "lowContrastPixels": 1,
+          "innerBandPixels": 2795,
+          "outerColorErrorPixels": 1114,
+          "outerColorErrorPercent": 15.880256593014968,
+          "lowContrastPercent": 0.03577817531305903,
+          "elapsedSeconds": 48.744,
+          "archiveExport": "exports/removegreen-default.webm",
+          "archiveScoredFrame": "scored-frames/removegreen-default.png"
+        },
+        {
+          "toolRun": "removegreen-tuned",
+          "exportFile": "removegreen-default-timed.webm",
+          "exportSha256": "dbf989215ef3024e11f1479133bd2d19db00bfa7b65f82060d5739618125ec60",
+          "frameIndex": 24,
+          "exportTimestamp": 1,
+          "exportSize": [
+            1280,
+            720
+          ],
+          "nativeViewport": null,
+          "markerMedian": [
+            55.0,
+            55.0,
+            55.0,
+            233.0,
+            234.0,
+            55.0
+          ],
+          "greenPixels": 0,
+          "outerBandPixels": 7015,
+          "greenPercent": 0.0,
+          "lowContrastPixels": 1,
+          "innerBandPixels": 2795,
+          "outerColorErrorPixels": 1113,
+          "outerColorErrorPercent": 15.86600142551675,
+          "lowContrastPercent": 0.03577817531305903,
+          "elapsedSeconds": 44.488,
+          "archiveExport": "exports/removegreen-tuned.webm",
+          "archiveScoredFrame": "scored-frames/removegreen-tuned.png"
+        }
+      ]
+    },
+    "peelmyvideo": {
+      "tool": "PeelMyVideo",
+      "version": "Web build 20261108-hero-video",
+      "access": "Free / online",
+      "parameters": "Auto #1A9A51. Tolerance / softness / spill 28 / 12 / 65 → 36 / 18 / 82.",
+      "runs": [
+        {
+          "toolRun": "peelmyvideo-default",
+          "exportFile": "peelmyvideo-default.webm",
+          "exportSha256": "94592bde1be6d7c74f6693155a1f18ec0e5cba42662625bf1a0e51b080fe7135",
+          "frameIndex": 24,
+          "exportTimestamp": 1,
+          "exportSize": [
+            640,
+            360
+          ],
+          "nativeViewport": null,
+          "markerMedian": [
+            42.0,
+            40.0,
+            42.0,
+            251.5,
+            252.0,
+            41.0
+          ],
+          "greenPixels": 142,
+          "outerBandPixels": 7015,
+          "greenPercent": 2.0242337847469707,
+          "lowContrastPixels": 1,
+          "innerBandPixels": 2795,
+          "outerColorErrorPixels": 1165,
+          "outerColorErrorPercent": 16.60727013542409,
+          "lowContrastPercent": 0.03577817531305903,
+          "elapsedSeconds": 7.658,
+          "archiveExport": "exports/peelmyvideo-default.webm",
+          "archiveScoredFrame": "scored-frames/peelmyvideo-default.png"
+        },
+        {
+          "toolRun": "peelmyvideo-tuned",
+          "exportFile": "peelmyvideo-tuned.webm",
+          "exportSha256": "6071b8cb0fa055c971d2f3ef3e5adda1691b38a3e59793f0e925fcdaafc69f29",
+          "frameIndex": 24,
+          "exportTimestamp": 1,
+          "exportSize": [
+            640,
+            360
+          ],
+          "nativeViewport": null,
+          "markerMedian": [
+            41.0,
+            41.5,
+            42.0,
+            252.5,
+            252.5,
+            40.0
+          ],
+          "greenPixels": 83,
+          "outerBandPixels": 7015,
+          "greenPercent": 1.1831789023521027,
+          "lowContrastPixels": 1,
+          "innerBandPixels": 2795,
+          "outerColorErrorPixels": 1106,
+          "outerColorErrorPercent": 15.766215253029223,
+          "lowContrastPercent": 0.03577817531305903,
+          "elapsedSeconds": 6.237,
+          "archiveExport": "exports/peelmyvideo-tuned.webm",
+          "archiveScoredFrame": "scored-frames/peelmyvideo-tuned.png"
+        }
+      ]
+    },
+    "ffmpeg": {
+      "tool": "FFmpeg",
+      "version": "9.0.2",
+      "access": "Free",
+      "parameters": "chromakey, #0ABA37. Similarity / blend 0.01 / 0 → 0.16 / 0.11.",
+      "runs": [
+        {
+          "toolRun": "ffmpeg-default",
+          "exportFile": "0024.png",
+          "exportSha256": "40f48855fa51022bbcc58332df34b1834128e4b85a030f2a47e6eae183a1a957",
+          "frameIndex": 24,
+          "exportTimestamp": 1,
+          "exportSize": [
+            640,
+            360
+          ],
+          "nativeViewport": null,
+          "markerMedian": [
+            56.0,
+            56.0,
+            56.0,
+            233.0,
+            232.5,
+            56.0
+          ],
+          "greenPixels": 6920,
+          "outerBandPixels": 7015,
+          "greenPercent": 98.64575908766928,
+          "lowContrastPixels": 0,
+          "innerBandPixels": 2795,
+          "outerColorErrorPixels": 7007,
+          "outerColorErrorPercent": 99.88595866001425,
+          "lowContrastPercent": 0.0,
+          "elapsedSeconds": 2.157321391045116,
+          "archiveExport": "exports/ffmpeg-default.png",
+          "archiveScoredFrame": "scored-frames/ffmpeg-default.png"
+        },
+        {
+          "toolRun": "ffmpeg-tuned",
+          "exportFile": "0024.png",
+          "exportSha256": "975a8ae1d00677c4d3aa4e35769888f3846d2f1c9f4f6dc8ab0b4afe35b78efb",
+          "frameIndex": 24,
+          "exportTimestamp": 1,
+          "exportSize": [
+            640,
+            360
+          ],
+          "nativeViewport": null,
+          "markerMedian": [
+            56.0,
+            56.0,
+            56.0,
+            233.0,
+            232.5,
+            56.0
+          ],
+          "greenPixels": 2,
+          "outerBandPixels": 7015,
+          "greenPercent": 0.02851033499643621,
+          "lowContrastPixels": 20,
+          "innerBandPixels": 2795,
+          "outerColorErrorPixels": 1132,
+          "outerColorErrorPercent": 16.136849607982892,
+          "lowContrastPercent": 0.7155635062611807,
+          "elapsedSeconds": 2.351341581030283,
+          "archiveExport": "exports/ffmpeg-tuned.png",
+          "archiveScoredFrame": "scored-frames/ffmpeg-tuned.png"
+        }
+      ]
+    },
+    "blender": {
+      "tool": "Blender",
+      "version": "4.5.16 LTS",
+      "access": "Free",
+      "parameters": "Keying, #0ABA37 in linear RGB. Black / white clip and despill 0 / 1 / 1 → 0.14 / 0.94 / 0.65.",
+      "runs": [
+        {
+          "toolRun": "blender-default",
+          "exportFile": "blender-default.png",
+          "exportSha256": "b4f12b33fc3706c9662c7e7912602fe02f8057b96a7bf3d4371722f20f123cbe",
+          "frameIndex": 24,
+          "exportTimestamp": 1,
+          "exportSize": [
+            640,
+            360
+          ],
+          "nativeViewport": null,
+          "markerMedian": [
+            57.0,
+            57.0,
+            57.0,
+            234.0,
+            234.5,
+            57.0
+          ],
+          "greenPixels": 0,
+          "outerBandPixels": 7015,
+          "greenPercent": 0.0,
+          "lowContrastPixels": 0,
+          "innerBandPixels": 2795,
+          "outerColorErrorPixels": 6253,
+          "outerColorErrorPercent": 89.1375623663578,
+          "lowContrastPercent": 0.0,
+          "elapsedSeconds": 0.19662582903401926,
+          "archiveExport": "exports/blender-default.png",
+          "archiveScoredFrame": "scored-frames/blender-default.png"
+        },
+        {
+          "toolRun": "blender-tuned",
+          "exportFile": "blender-tuned.png",
+          "exportSha256": "2895ef3ddcba092b679867af86f27b320872e7fbfdf25a36dfd8a5e379e159aa",
+          "frameIndex": 24,
+          "exportTimestamp": 1,
+          "exportSize": [
+            640,
+            360
+          ],
+          "nativeViewport": null,
+          "markerMedian": [
+            57.0,
+            57.0,
+            57.0,
+            234.0,
+            234.5,
+            57.0
+          ],
+          "greenPixels": 259,
+          "outerBandPixels": 7015,
+          "greenPercent": 3.692088382038489,
+          "lowContrastPixels": 0,
+          "innerBandPixels": 2795,
+          "outerColorErrorPixels": 6134,
+          "outerColorErrorPercent": 87.44119743406985,
+          "lowContrastPercent": 0.0,
+          "elapsedSeconds": 1.3307252740487456,
+          "archiveExport": "exports/blender-tuned.png",
+          "archiveScoredFrame": "scored-frames/blender-tuned.png"
+        }
+      ]
+    },
+    "natron": {
+      "tool": "Natron",
+      "version": "2.5.0, ChromaKeyer 1.1",
+      "access": "Free",
+      "parameters": "ChromaKeyer, #0ABA37. Acceptance / suppression angles and key lift 120° / 40° / 0 → 102° / 52° / 0.04.",
+      "runs": [
+        {
+          "toolRun": "natron-default",
+          "exportFile": "natron-default-0025.png",
+          "exportSha256": "4f425bcf3021c9e7e38bf499b309f45ec0c21ceea408de7471bfef6178ab6584",
+          "frameIndex": 24,
+          "exportTimestamp": 1,
+          "exportSize": [
+            1920,
+            1080
+          ],
+          "nativeViewport": [
+            0,
+            720,
+            640,
+            1080
+          ],
+          "markerMedian": [
+            69.5,
+            69.0,
+            70.0,
+            235.0,
+            235.0,
+            70.0
+          ],
+          "greenPixels": 0,
+          "outerBandPixels": 7015,
+          "greenPercent": 0.0,
+          "lowContrastPixels": 0,
+          "innerBandPixels": 2795,
+          "outerColorErrorPixels": 4034,
+          "outerColorErrorPercent": 57.50534568781183,
+          "lowContrastPercent": 0.0,
+          "elapsedSeconds": 7.065653562545776,
+          "archiveExport": "exports/natron-default.png",
+          "archiveScoredFrame": "scored-frames/natron-default.png"
+        },
+        {
+          "toolRun": "natron-tuned",
+          "exportFile": "natron-tuned-0025.png",
+          "exportSha256": "696c48bedf50230cfa4e6632a48a868c22c843d1de1059ad714d07ed9f350181",
+          "frameIndex": 24,
+          "exportTimestamp": 1,
+          "exportSize": [
+            1920,
+            1080
+          ],
+          "nativeViewport": [
+            0,
+            720,
+            640,
+            1080
+          ],
+          "markerMedian": [
+            69.5,
+            69.0,
+            70.0,
+            235.0,
+            235.0,
+            70.0
+          ],
+          "greenPixels": 0,
+          "outerBandPixels": 7015,
+          "greenPercent": 0.0,
+          "lowContrastPixels": 0,
+          "innerBandPixels": 2795,
+          "outerColorErrorPixels": 4874,
+          "outerColorErrorPercent": 69.47968638631504,
+          "lowContrastPercent": 0.0,
+          "elapsedSeconds": 6.129849195480347,
+          "archiveExport": "exports/natron-tuned.png",
+          "archiveScoredFrame": "scored-frames/natron-tuned.png"
+        }
+      ]
+    },
+    "imagemagick": {
+      "tool": "ImageMagick",
+      "version": "7.1.2-35 Q8",
+      "access": "Free",
+      "parameters": "Native color-to-transparency, #0ABA37. Fuzz 0% → 26%. The selected frame was decoded from the clip to PNG.",
+      "runs": [
+        {
+          "toolRun": "imagemagick-default",
+          "exportFile": "imagemagick-default-output.png",
+          "exportSha256": "4ff9c9e74a8aaf308acbafc96292e8ef6a6b5d693a2c3a6036d1282a5a138d08",
+          "frameIndex": 24,
+          "exportTimestamp": 1.0,
+          "exportSize": [
+            640,
+            360
+          ],
+          "nativeViewport": null,
+          "markerMedian": [
+            56.0,
+            56.0,
+            56.0,
+            233.0,
+            232.5,
+            56.0
+          ],
+          "greenPixels": 6919,
+          "outerBandPixels": 7015,
+          "greenPercent": 98.63150392017106,
+          "lowContrastPixels": 0,
+          "innerBandPixels": 2795,
+          "outerColorErrorPixels": 7006,
+          "outerColorErrorPercent": 99.87170349251603,
+          "lowContrastPercent": 0.0,
+          "elapsedSeconds": 3.8043293219525367,
+          "archiveExport": "exports/imagemagick-default.png",
+          "archiveScoredFrame": "scored-frames/imagemagick-default.png"
+        },
+        {
+          "toolRun": "imagemagick-tuned",
+          "exportFile": "imagemagick-tuned-output.png",
+          "exportSha256": "458aacb41cbb16faf47bcb773c094295254974628c9a6f72c20ed968aa6913b0",
+          "frameIndex": 24,
+          "exportTimestamp": 1.0,
+          "exportSize": [
+            640,
+            360
+          ],
+          "nativeViewport": null,
+          "markerMedian": [
+            56.0,
+            56.0,
+            56.0,
+            233.0,
+            232.5,
+            56.0
+          ],
+          "greenPixels": 12,
+          "outerBandPixels": 7015,
+          "greenPercent": 0.17106200997861726,
+          "lowContrastPixels": 41,
+          "innerBandPixels": 2795,
+          "outerColorErrorPixels": 1130,
+          "outerColorErrorPercent": 16.10833927298646,
+          "lowContrastPercent": 1.4669051878354205,
+          "elapsedSeconds": 2.8589887830312364,
+          "archiveExport": "exports/imagemagick-tuned.png",
+          "archiveScoredFrame": "scored-frames/imagemagick-tuned.png"
+        }
+      ]
+    },
+    "avisynth": {
+      "tool": "AviSynth+",
+      "version": "3.7.5 / FFMS2 5.0",
+      "access": "Free",
+      "parameters": "ColorKeyMask, #0ABA37. Default channel tolerance → blue / green / red 55 / 55 / 45.",
+      "runs": [
+        {
+          "toolRun": "avisynth-default",
+          "exportFile": "0024.png",
+          "exportSha256": "9ef89eef237760c298598303af905f8e1559d9bfaee4962e4d04bf9c4ebf2d72",
+          "frameIndex": 24,
+          "exportTimestamp": 1.0,
+          "exportSize": [
+            640,
+            360
+          ],
+          "nativeViewport": null,
+          "markerMedian": [
+            57.0,
+            57.0,
+            58.5,
+            236.0,
+            234.0,
+            57.0
+          ],
+          "greenPixels": 6459,
+          "outerBandPixels": 7015,
+          "greenPercent": 92.07412687099074,
+          "lowContrastPixels": 0,
+          "innerBandPixels": 2795,
+          "outerColorErrorPixels": 6476,
+          "outerColorErrorPercent": 92.31646471846044,
+          "lowContrastPercent": 0.0,
+          "elapsedSeconds": 6.713868941005785,
+          "archiveExport": "exports/avisynth-default.png",
+          "archiveScoredFrame": "scored-frames/avisynth-default.png"
+        },
+        {
+          "toolRun": "avisynth-tuned",
+          "exportFile": "0024.png",
+          "exportSha256": "c29bf5283833f5f2703cf5fda3beb16ac94c0bed85245d7c3716c0826aa968b8",
+          "frameIndex": 24,
+          "exportTimestamp": 1.0,
+          "exportSize": [
+            640,
+            360
+          ],
+          "nativeViewport": null,
+          "markerMedian": [
+            57.0,
+            57.0,
+            58.5,
+            236.0,
+            234.0,
+            57.0
+          ],
+          "greenPixels": 819,
+          "outerBandPixels": 7015,
+          "greenPercent": 11.674982181040628,
+          "lowContrastPixels": 0,
+          "innerBandPixels": 2795,
+          "outerColorErrorPixels": 1339,
+          "outerColorErrorPercent": 19.087669280114042,
+          "lowContrastPercent": 0.0,
+          "elapsedSeconds": 5.323372662998736,
+          "archiveExport": "exports/avisynth-tuned.png",
+          "archiveScoredFrame": "scored-frames/avisynth-tuned.png"
+        }
+      ]
+    }
+  }
+}

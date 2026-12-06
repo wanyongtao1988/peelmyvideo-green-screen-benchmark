@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: PeelMyVideo green screen benchmark
+message: If you use this dataset, please cite it using the metadata from this file.
+type: dataset
+authors:
+  - name: PeelMyVideo
+    website: "https://peelmyvideo.com"
+    email: support@peelmyvideo.com
+version: 1.0.0
+date-released: "2026-12-06"
+license: CC-BY-4.0
+url: "https://peelmyvideo.com/green-screen-benchmark"
+repository-code: "https://github.com/wanyongtao1988/peelmyvideo-green-screen-benchmark"
+abstract: >-
+  Reproducible single-clip comparison of free green-screen / chroma-key
+  tools (OBS Studio, RemoveGreen, PeelMyVideo, FFmpeg, Blender, Natron,
+  ImageMagick and AviSynth+) on a synthetic 640 × 360 fixture, with the
+  source clip, straight-alpha reference, exports, measurement scripts and
+  recorded pixel counts. PeelMyVideo ran the test and included its own
+  product.
+keywords:
+  - chroma key
+  - green screen
+  - video matting
+  - alpha channel
+  - WebM
+  - browser chroma key
