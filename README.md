@@ -73,6 +73,57 @@ The source code in `fixture.py`, `measure.py` and `requirements.txt` is licensed
 
 ## Cite this benchmark
 
-PeelMyVideo. (2026). *PeelMyVideo green screen benchmark* (v1.0.0) [Data set]. https://peelmyvideo.com/green-screen-benchmark
+PeelMyVideo. (2026). *PeelMyVideo green screen benchmark* (v1.0.0) [Data set]. https://doi.org/10.5281/zenodo.24893170
 
-A Zenodo DOI will be added here once the record is published.
+DOI: [10.5281/zenodo.24893170](https://doi.org/10.5281/zenodo.24893170) ([Zenodo record](https://zenodo.org/records/24893170)).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
